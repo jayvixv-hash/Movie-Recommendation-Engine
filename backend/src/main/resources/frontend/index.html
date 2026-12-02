@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommendation Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Movie Recommendation Engine</h1>
+        <p>Discover movies picked for your taste.</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>Get Your Recommendations</h2>
+            <p>Enter your User ID to discover movies recommended for you.</p>
+
+            <div class="search-box">
+                <input
+                    type="number"
+                    id="userId"
+                    placeholder="Enter User ID"
+                    min="1"
+                >
+                <button id="recommendButton">Find Movies</button>
+            </div>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="recommendations-section">
+            <h2>Your Recommended Movies</h2>
+
+            <div id="recommendations" class="movie-container">
+                <p>Enter your User ID to see your recommendations.</p>
+            </div>
+        </section>
+
+        <section class="recommendations-section">
+            <h2>Explore Movie Catalogue</h2>
+            <p>Browse movies available in our database.</p>
+
+            <input
+                type="text"
+                id="movieSearch"
+                placeholder="Search movies by title..."
+                class="movie-search"
+            >
+
+            <p id="movieCount">Loading movies...</p>
+
+            <div id="catalogue" class="movie-container">
+                <p>Loading movies...</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="movieDetailsModal" class="movie-details-modal" hidden>
+        <div class="movie-details-content">
+
+            <button id="closeDetails" class="close-details">
+                &times;
+            </button>
+
+            <div class="movie-details-layout">
+                <div class="movie-details-poster">
+                    <img id="detailsPoster" src="" alt="Movie Poster">
+                </div>
+
+                <div class="movie-details-info">
+                    <h2 id="detailsTitle"></h2>
+
+                    <p id="detailsYear"></p>
+
+                    <div id="detailsGenres" class="details-genres"></div>
+
+                    <h3>Overview</h3>
+                    <p id="detailsOverview"></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>Movie Recommendation Engine | Collaborative Filtering</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
